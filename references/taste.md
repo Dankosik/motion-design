@@ -1,0 +1,20 @@
+# Taste
+
+A generated film announces itself in two seconds through either of two opposite failures: noisy template slop (abstract neon meshes, decorative orbs, floating glass panels, icon-grid feature parades) or sterile emptiness (tiny centered copy and sparse placeholder boxes on bare grounds beat after beat). Restraint means unmistakable focal hierarchy with real craft inside the subject, not an empty frame.
+
+## Composition and visual world
+
+- **Earn a poster frame.** Derive palette, typography, materials, and lighting from the brief, brand, or physical subject, and invest enough craft — tactile surface, directional light, scale contrast, or authentic detail — that at least one moment stands on its own as a compelling still, not just generic default copy dropped on a plain slide.
+- **One focal subject, varied silhouettes.** Break caption-over-centered-card monotony by varying shot silhouettes across consecutive beats — alternating full-frame surfaces, macro close-ups on a decisive detail, clean type beats, splits, and full-bleed outcomes so emphasis comes from changing the subject's scale, not just inflating headline size. Keep supporting layers quiet as ground, light, or shape rather than dimmed, blurred "text as fog" behind copy, and make any crop read as a deliberate close-up with clear landmarks rather than mid-size UI or resting words clipped at the frame edge.
+- **Use color and material honestly.** Keep accent color disciplined so it consistently signals meaning (active state, selection, change, brand mark) rather than flooding every element. Build depth from the subject's own layers rather than decorative background hairlines, vignettes, ground blooms, or unrelated props. Use translucent glass only where real detail sits behind it with coherent rim light, reserve depth-of-field blur for shapes rather than unreadably blurring text, and unify photographs or footage under one light and color grade — acting on them rather than hanging stock as wallpaper, and placing copy on a calm area or clean ground instead of slapping opaque rescue plates over busy imagery.
+
+## Rhythm, holds, and mood
+
+- **Alive holds, earned stillness.** Mid-film holds exist while the viewer has something new to read or absorb; keep them subtly alive through a gentle settle tail, purposeful push, or live product state — avoiding both accidental dead freezes mid-edit and aimless sinusoidal bobbing or perpetual decorative drift. Reserve true stillness for the settled closing hold (or an explicit editorial pause).
+- **Shape cadence and amplitude.** Compress list and series staggers after the first readable items instead of marching on a mechanical fixed interval, and slow cadence when building weight. Alternate bold full-frame compositional changes with tight local detail (continuous tiny edits inside a stationary frame still feel slow). Where the visual world invites it, contrast crisp stepped digital or handmade timing against smooth physical camera and light motion in the same shot.
+- **Translate mood into rhythm, not louder styling.** Express brief directions like "bold," "energetic," or "quiet" through cut precision, scale contrast, and rhythmic contrast rather than cranked font weights, exclamation marks, or boilerplate SaaS tics (ubiquitous uppercase kicker pills, empty imperative triplets, wide-tracked letter pull-ins).
+
+## Motifs and earned endings
+
+- **Make every device earn its return.** Keep one coherent visual rule across the piece, varying its scale, direction, or role when it returns rather than stamping identical copy-paste repeats.
+- **Choreograph the ending backwards from the mark.** Unless the format dictates otherwise, let the final lockup emerge naturally from the closing object, phrase, or payoff image rather than fading to blank for a detached static logo card (and avoid staging a redundant second reveal if the product was already named at the turn). Give invented brands a mark with a real visual idea rather than placeholder primitives.

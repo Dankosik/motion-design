@@ -19,10 +19,11 @@ Honor the brief's audience, tone, duration, aspect ratio, destination, sound nee
 
 | When working on | Read |
 | --- | --- |
-| Story arc, on-screen copy, pacing, visual system, references, series, or format rules (launch, walkthrough, explainer, loop, sting, vertical, storyboard) | [Direction and formats](references/direction-and-formats.md) |
-| Visual continuity, transitions, motion physics, kinetic typography, real product UI or 3D fidelity, and visual effects | [Craft and transitions](references/craft-and-transitions.md) |
-| Music selection, dynamic contrast, silence, SFX attack alignment, loudness, mono translation, and audio rights | [Sound](references/sound.md) |
-| Early visual proofs, workstation limits, decoded export verification, and reviewing or revising an existing cut | [Production and review](references/production-and-review.md) |
+| What makes a cut feel crafted rather than generated — visual hierarchy, silhouette variety, pacing feel, color/material taste, and earned endings | [Taste](references/taste.md) |
+| Story spine, on-screen copy, working with or without references, series, and format rules (launch, walkthrough, explainer, loop, sting, vertical, storyboard) | [Direction and formats](references/direction-and-formats.md) |
+| Continuity, transitions, motion physics, camera math, kinetic typography, real product UI or 3D craft, and compositing | [Craft and transitions](references/craft-and-transitions.md) |
+| Music structure, silence, SFX attack alignment, mix hierarchy, audio-reactive motion, loudness, mono translation, and audio rights | [Sound](references/sound.md) |
+| Early proofs, color conversion, chunked rendering, workstation limits, decoded export verification, and reviewing or revising a cut | [Production and review](references/production-and-review.md) |
 
 ## What must stay true
 
