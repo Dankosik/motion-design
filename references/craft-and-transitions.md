@@ -1,6 +1,6 @@
 # Craft and transitions
 
-An effect or transition earns its place when it makes a relationship clearer or transforms source material into what the next shot needs. Before picking a technique, name the last clear outgoing state, the first readable incoming state, and the detail the viewer follows between them.
+An effect or transition earns its place when it makes a relationship clearer or transforms source material into what the next shot needs. Unless unbroken spatial or rhythmic continuity is the piece's core premise, prioritize competing cut criteria from the viewer down: **emotional and conceptual shift → rhythm → eye-trace → 2D screen composition → 3D spatial continuity** — sacrifice mechanical smoothness from the bottom up rather than sacrificing a living beat or clear turn for a seamless camera stunt. Before picking a technique, name the last clear outgoing state, the first readable incoming state, and the detail the viewer follows between them.
 
 ## Continuity and transitions
 

@@ -41,11 +41,11 @@ an editable project and a playable 1080p60 MP4 that reads clearly on mute.
 ## What's inside
 
 - [SKILL.md](SKILL.md) — Core deliverable bar, truthfulness/privacy/rights boundaries, and progressive-disclosure pointers.
-- [Taste](references/taste.md) — Visual judgment separating crafted motion design from both AI slop and sterile minimalism: poster-frame bar, silhouette variety, alive holds, color/material honesty, mood-to-rhythm translation, and earned endings.
+- [Taste](references/taste.md) — Visual judgment separating crafted motion design from both AI slop and sterile minimalism: concept-to-form fit, poster-frame bar, motivated motion, silhouette variety, pacing contrast, color/material honesty, tonal and metaphor restraint, and earned endings.
 - [Direction and formats](references/direction-and-formats.md) — Narrative spines, on-screen copy and gaze craft, working with or without references, and format-specific rules (launch, walkthrough, explainer, seamless loop, logo sting, vertical teaser, series, storyboard).
-- [Craft and transitions](references/craft-and-transitions.md) — Primary-subject continuity, asymmetric exits, speed-ramp integration, arc-length splines, spatiotemporal aliasing, frame and host-runtime determinism, kinetic typography, and real product UI.
+- [Craft and transitions](references/craft-and-transitions.md) — Cut priority hierarchy, primary-subject continuity, asymmetric exits, speed-ramp integration, arc-length splines, spatiotemporal aliasing, frame and host-runtime determinism, kinetic typography, and real product UI.
 - [Compositing, vectors, and 3D](references/compositing-vectors-and-3d.md) — Linear-light and perceptual (`Oklab`/`Oklch`) color pipelines, hue-preserving display transforms, associated alpha and isolated group opacity, low-ringing resampling, 3D camera/depth/orientation math, shaders, and vector morph topology.
-- [Sound](references/sound.md) — Music phrasing, designed silence, perceptual fades and correlation-matched crossfades, dry subordinate SFX, perceived-attack and `ITU-R BT.1359` sync alignment, audio-reactive discipline, full-mix vs. short/sparse loudness, short-window mono checks, honest audio verification, and rights.
+- [Sound](references/sound.md) — Music phrasing, designed silence, perceptual fades and correlation-matched crossfades, selective synchresis over generic SFX, perceived-attack and `ITU-R BT.1359` sync alignment, audio-reactive discipline, full-mix vs. short/sparse loudness, short-window mono checks, honest audio verification, and rights.
 - [Production and review](references/production-and-review.md) — Cheap early proofs, wide-gamut/`4:2:0` color conversion, dithering, rate control and GOP alignment, silent chunked renders, photosensitive safety, decoded-export verification, independent fresh-context review, and cut critique.
 
 ## Credits and inspiration
