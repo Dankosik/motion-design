@@ -14,7 +14,7 @@ Heavy motion-design kits often ship hundreds of kilobytes of rigid checklists, b
 - treating sound as an afterthought or aligning SFX to file start rather than the audible attack;
 - signing off from code instead of inspecting actual decoded frames, consecutive transition frames, phone-width legibility, and media integrity.
 
-`motion-design` distills those failure modes into a compact, intent-first skill (six Markdown files, zero bundled runtime scripts) that works with whichever stack fits the brief — Remotion, HTML/Canvas/WebGL, Skia, Three.js, Manim, FFmpeg, or native editors.
+`motion-design` distills those failure modes into a compact, intent-first skill (seven Markdown files, zero bundled runtime scripts) that works with whichever stack fits the brief — Remotion, HTML/Canvas/WebGL, Skia, Three.js, Manim, FFmpeg, or native editors.
 
 ## Quick start
 
@@ -42,10 +42,11 @@ an editable project and a playable 1080p60 MP4 that reads clearly on mute.
 
 - [SKILL.md](SKILL.md) — Core deliverable bar, truthfulness/privacy/rights boundaries, and progressive-disclosure pointers.
 - [Taste](references/taste.md) — Visual judgment separating crafted motion design from both AI slop and sterile minimalism: poster-frame bar, silhouette variety, alive holds, color/material honesty, mood-to-rhythm translation, and earned endings.
-- [Direction and formats](references/direction-and-formats.md) — Narrative spines, on-screen copy craft, working with or without references, and format-specific rules (launch, walkthrough, explainer, seamless loop, logo sting, vertical teaser, series, storyboard).
-- [Craft and transitions](references/craft-and-transitions.md) — Primary-subject continuity, asymmetric exits and velocity boundaries, coupled camera math, deterministic evaluation, kinetic typography, real product UI/3D craft, and linear-light compositing.
-- [Sound](references/sound.md) — Music phrasing, designed silence, dry subordinate SFX and perceived-attack alignment, audio-reactive discipline, post-encode loudness, short-window mono checks, honest audio verification, and rights.
-- [Production and review](references/production-and-review.md) — Cheap early proofs, explicit RGB→YUV conversion, silent chunked renders, decoded-export verification, independent fresh-context review, and cut critique.
+- [Direction and formats](references/direction-and-formats.md) — Narrative spines, on-screen copy and gaze craft, working with or without references, and format-specific rules (launch, walkthrough, explainer, seamless loop, logo sting, vertical teaser, series, storyboard).
+- [Craft and transitions](references/craft-and-transitions.md) — Primary-subject continuity, asymmetric exits, speed-ramp integration, arc-length splines, spatiotemporal aliasing, frame and host-runtime determinism, kinetic typography, and real product UI.
+- [Compositing, vectors, and 3D](references/compositing-vectors-and-3d.md) — Linear-light and perceptual (`Oklab`/`Oklch`) color pipelines, hue-preserving display transforms, associated alpha and isolated group opacity, low-ringing resampling, 3D camera/depth/orientation math, shaders, and vector morph topology.
+- [Sound](references/sound.md) — Music phrasing, designed silence, perceptual fades and correlation-matched crossfades, dry subordinate SFX, perceived-attack and `ITU-R BT.1359` sync alignment, audio-reactive discipline, full-mix vs. short/sparse loudness, short-window mono checks, honest audio verification, and rights.
+- [Production and review](references/production-and-review.md) — Cheap early proofs, wide-gamut/`4:2:0` color conversion, dithering, rate control and GOP alignment, silent chunked renders, photosensitive safety, decoded-export verification, independent fresh-context review, and cut critique.
 
 ## Credits and inspiration
 

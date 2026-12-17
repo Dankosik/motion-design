@@ -20,16 +20,17 @@ Honor the brief's audience, tone, duration, aspect ratio, destination, sound nee
 | When working on | Read |
 | --- | --- |
 | What makes a cut feel crafted rather than generated — visual hierarchy, silhouette variety, pacing feel, color/material taste, and earned endings | [Taste](references/taste.md) |
-| Story spine, on-screen copy, working with or without references, series, and format rules (launch, walkthrough, explainer, loop, sting, vertical, storyboard) | [Direction and formats](references/direction-and-formats.md) |
-| Continuity, transitions, motion physics, camera math, kinetic typography, real product UI or 3D craft, and compositing | [Craft and transitions](references/craft-and-transitions.md) |
-| Music structure, silence, SFX attack alignment, mix hierarchy, audio-reactive motion, loudness, mono translation, and audio rights | [Sound](references/sound.md) |
-| Early proofs, color conversion, chunked rendering, workstation limits, decoded export verification, and reviewing or revising a cut | [Production and review](references/production-and-review.md) |
+| Story spine, on-screen copy, gaze/cut pacing, working with or without references, series, and format rules (launch, walkthrough, explainer, loop, sting, vertical, storyboard) | [Direction and formats](references/direction-and-formats.md) |
+| Continuity, transitions, motion physics, speed/path math, frame & runtime determinism, kinetic typography, and real product UI | [Craft and transitions](references/craft-and-transitions.md) |
+| Gradients and color transitions, multi-layer fades and alpha compositing, bloom or display transforms, downscaling UI or imagery, SVG/Canvas strokes and morphs, or 3D/shaders | [Compositing, vectors, and 3D](references/compositing-vectors-and-3d.md) |
+| Music structure, silence, perceptual fades/crossfades, SFX attack & A/V sync alignment, audio-reactive motion, short vs. full-mix loudness, mono translation, and audio rights | [Sound](references/sound.md) |
+| Before rendering, exporting, or reviewing — early proofs, `4:2:0` luminance contrast, wide-gamut/dithering, rate control/GOPs, chunked renders, photosensitive safety, decoded export verification, and cut critique | [Production and review](references/production-and-review.md) |
 
 ## What must stay true
 
 - **Ground real products in primary evidence.** Use actual assets, current UI states, and the specific product's real mark rather than approximating known brands or confusing a parent brand or integration with the product itself. Verify factual claims, names, and numbers; never fabricate customer proof or metrics. When required brand marks, current UI, or factual proof are unavailable, ask for them or get approval for a clearly labeled stand-in or storyboard rather than redrawing known marks from memory or guessing product behavior.
 - **Label provenance honestly.** Distinguish real captures, reconstructed interfaces, artistic visualizations, fictional concepts, and licensed recordings versus synthesized, AI-generated, or placeholder audio in the handoff.
-- **Protect privacy and rights.** Keep real accounts, secrets, personal data, private reference clips, and unlicensed media out of frames and redistributable packages. Confirm license terms for third-party music, SFX, fonts, marks, and footage, and include concise credits.
+- **Protect privacy and rights.** Keep real accounts, secrets, personal data, private reference clips, and unlicensed media out of frames and redistributable packages, and keep third-party licensed source files out of redistributable packages where license terms restrict redistribution. Confirm license terms for third-party music, SFX, fonts, marks, and footage, and include concise credits (author/artist, title, source, license, and material edits).
 
 ## Done when
 
