@@ -1,0 +1,21 @@
+# 3D and Shaders
+
+## Cameras and framing
+
+- **Exponential 3D dollies**: interpolate perspective dolly distance exponentially (or couple focal length proportionally to distance for dolly-zooms) rather than linearly in depth.
+- **Bounding-axis FOV**: when recomposing a 3D camera across aspect ratios, derive field of view from the axis bounding the subject rather than keeping vertical FOV fixed.
+
+## Depth and coplanar surfaces
+
+- **Tight depth precision**: push the near plane as far forward as visible geometry permits, or use reversed-Z floating-point depth (`[0, 1]` clip-space), to prevent distant z-fighting.
+- **Explicit coplanar separation**: separate stacked cards, screens, and decals via deliberate depth spacing, polygon offset, or explicit draw order instead of razor-thin epsilons.
+
+## Orientations and rails
+
+- **Clean orientation blends**: interpolate 3D rotations along the shortest geodesic with hemisphere-aligned quaternions instead of Euler angles, and decompose affine matrices into translation, rotation, and scale/stretch before blending.
+- **Parallel-transport rail frames**: transport orientation along 3D camera rails, ribbons, and swept paths with rotation-minimizing frames instead of Frenet normals or fixed world-up to prevent 180° roll flips.
+
+## Shaders and SDFs
+
+- **Numeric and MSAA guards**: block `NaN` and negative-power values before blur or bloom, use centroid interpolation with renormalized normals to stop MSAA silhouette fireflies, and filter high-curvature speculars.
+- **SDF bounds**: keep SDF and extrusion bevels below half the thinnest stroke, and scale march steps by the smallest axis under non-uniform scaling.
