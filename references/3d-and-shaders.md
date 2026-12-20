@@ -12,7 +12,7 @@
 
 ## Orientations and rails
 
-- **Clean orientation blends**: interpolate 3D rotations along the shortest geodesic with hemisphere-aligned quaternions instead of Euler angles, and decompose affine matrices into translation, rotation, and scale/stretch before blending.
+- **Rotation paths.** When only the end poses matter, use hemisphere-aligned quaternions for a shortest-arc blend. Preserve a specified spin with an unwrapped angle about its axis or intermediate keys less than 180° apart along the intended path. Decompose affine matrices into translation, rotation and scale/stretch before blending.
 - **Parallel-transport rail frames**: transport orientation along 3D camera rails, ribbons, and swept paths with rotation-minimizing frames instead of Frenet normals or fixed world-up to prevent 180° roll flips.
 
 ## Shaders and SDFs

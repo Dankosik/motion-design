@@ -20,7 +20,7 @@ Pose one clear question, make the evidence itself move, shift composition when t
 ## Seamless loop
 
 - **Frame boundary.** Frame `N - 1` sits one normal step before frame `0`. Render the period once, excluding the duplicate endpoint. A deliberate hold can span the wrap.
-- **Periodic math and tails**: every periodic cycle divides loop length evenly, constant-motion cycles stay steady across the wrap, and damped springs or exponential follower tails retire cleanly before the boundary.
+- **Visible period.** Match the visible pattern and its motion across the wrap. Identical elements can trade places if their markings, lighting and trails also match. Keep constant motion steady and let nonperiodic spring or follower tails settle before the boundary.
 - **Encoding**: close GOPs at the loop boundary (see [encoding.md](encoding.md)).
 - **Audio when present.** Apply the [mix guidance](sound.md#mix-loudness-and-verification) and check decoded AAC edit-list (`elst`) priming and padding for wrap clicks or gaps.
 - **Verification.** Inspect frames `N - 1`, `0`, and `1` side by side on the decoded export. Check the wrap for a seam, flash or intrusive end card.
