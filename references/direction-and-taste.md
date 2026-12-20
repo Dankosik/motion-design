@@ -1,35 +1,44 @@
 # Direction and Taste
 
-## Story spine and opening
+The visual idea is the relationship the audience can discover by watching. A shot list can describe every object and still leave that relationship invisible.
 
-- **Start in motion on subject-specific evidence.** Open with a concrete change only this subject could credibly show (unless the brief calls for a quiet reveal) so subject and payoff register immediately.
-- **Design it twice when direction is open.** Draft 2 to 3 structurally distinct visual spines before coding and recommend one. Pick a spine native to the claim: a single transforming artifact, an unbroken camera journey, a sentence whose nouns turn into live visuals, one verified metric unpacked, a before/after world inversion, a time progression, a transforming brand primitive, or a recurring hub-and-dive map.
-- **Make turns happen inside real surfaces.** Express pivots as visible events (state flip, result resolving, obstacle clearing) rather than bare title cards or static box swaps. Establish one clear subject before multiplying density, close the loop with a visible payoff (such as returning to the opening artifact transformed), and keep mascots or fictional scenarios subordinate to actual product capability.
-- **Match fixed duration with new consequences.** Meet an explicit runtime by deepening the story with another real consequence rather than stretching a completed beat or speeding up a finished cut.
+## Choose a visual idea
 
-## Copy and eye-trace
+- **Open direction.** Before coding, propose two or three ways to make the audience experience the idea and recommend one. Vary what the viewer knows, when they know it or whose point of view they share. A growing archive can swallow a letter until you lose it, or the camera can stay on that letter as the archive grows around it. Same material, different stakes.
+- **Given direction.** Keep approved decisions. Find the expressive choice still open, even if it is only the length of a pause.
+- **References.** Separate admired moments from examples to avoid. Extract the timing, use of space, point of fixation or cut hidden in an action. Translate the mechanic into original work at the pace this format needs.
+- **Specificity.** Start from the subject's material, behavior or constraint. For a competitive claim, cover the mark. If a rival fits unchanged, locate the difference in the action or its result. For a study of atmosphere or form the sensory experience itself can be the point.
 
-- **Divide the job between words and picture.** Cut copy that repeats visible UI or announces the next shot. Show concrete change in non-typographic visuals, and reserve superlatives and release claims for verified facts.
-- **Budget reading time and clean breaks.** Anchor short phrases in a stable reading area with real dwell for unfamiliar terms and numbers. Break sentences where an image finishes the thought, and read split phrases both sequentially and in isolation so no cut leaves an awkward partial phrase or orphaned verb.
-- **Protect eye-trace.** Keep secondary elements still or in gentle continuous motion while new copy appears so sudden onsets do not hijack gaze. Across hard cuts, land the incoming focal subject near the outgoing gaze position or budget extra dwell for refixation.
+## Stage the change
 
-## Working with references
+What does the viewer have time to learn before the film asks them to notice a difference?
 
-- **With references**: separate admired moments from examples to avoid and note format clocks (montage, tutorial, narrative launch). Extract mechanics (reading windows, gaze landing, cut anticipation, negative space, clean hard cuts disguised as seamless) and translate them into original art and copy.
-- **Without references**: build the opening from the subject's actual material (an interrupted action, a revealing outcome, or a concrete detail expanding into the system).
+- **Opening.** Establish the subject with a revealing detail, interrupted action, telling outcome or charged stillness. Give the eye a foothold before multiplying detail.
+- **Turn.** Distinguish the event from the response it provokes. If the response is easier to see, the viewer may feel the emotion but miss its cause. When the cause matters, let the audience discover the change before the reaction competes for attention. When surprise matters, a reaction can make us curious about a cause still offscreen.
+- **Continuity.** In a product film show the actual state resolving and what it enables. In a visual metaphor keep enough of the original shape, gesture or rhythm recognizable to feel its new role. A cut can do this as well as a transformation.
+- **Consequence.** Give the changed state time to register. If the running time feels long, test whether another genuine consequence, a longer anticipation or an earlier ending serves the brief. Respect fixed duration.
+- **Ending.** A return can answer the opening, change its meaning or leave an expectation deliberately unmet. When a lockup is needed, work backwards from it so the last object, phrase or result earns the reveal. Avoid introducing the same identity twice. Give invented marks a visual idea of their own.
 
-## Visual craft and restraint
+## Compose for the eye
 
-- **Pass the logo-swap test.** Derive palette, typography, lighting, materials, and motion grammar from how the subject actually works and feels, anchored in proportion, rhythmic contrast, and material honesty.
-- **Meet the poster frame bar.** Invest tactile surface, directional light, scale contrast, or authentic detail so key story beats stand alone as composed stills, not only title or closing cards.
-- **One focal subject, varied silhouettes.** Alternate shot silhouettes across beats (full-frame surfaces, macro close-ups, clean type beats, splits, full-bleed outcomes) so emphasis comes from scale shifts rather than bigger headlines. Keep supporting layers quiet as ground, light, or shape (never dimmed blurred text behind copy), and make crops deliberate close-ups with clear landmarks rather than clipped mid-size UI or resting words.
-- **Use color, depth, and optical effects honestly.** Keep accent color disciplined for semantic meaning (active state, selection, change, brand mark). Build depth from the subject's own layers and tightening contact shadows. Use translucent glass only over real detail with coherent rim light and reliable text contrast, and keep depth-of-field blur off text. Unify photos and footage under one light and color grade, act on them rather than hanging stock as wallpaper, and place copy on a calm area or clean ground.
-- **Earn abstraction and material feel.** Unless formal study or atmosphere is the brief, use abstract geometry only when it enacts a clear idea or mechanic. For intangible software, AI, or services, tactile resistance or human imperfection builds trust faster than frictionless CGI.
+- **Eye-trace** is the path of attention within and between shots. Trace it through the actual action. A small, sudden onset can steal a cut from a much larger subject. Quiet competitors while the eye is reading. Across cuts meet the outgoing gaze or allow time to find the new focus.
+- **Poster frame.** Look at a decisive moment away from the title and end cards. If the key detail reads as decoration, give it room, contrast or a change of scale. If a close-up loses the relationship that makes it meaningful, pull back or keep a landmark.
+- **Words and picture.** Give each a job. Type can perform the action itself. Where the image proves a change, copy can supply the implication. Test split phrases in sequence and in isolation for unintended meanings. Count reading time from when the eye arrives and the ink is legible, allowing for unfamiliar terms and numbers.
+- **Color and material.** Derive type, palette and motion from the subject. Keep accents consistent enough to track states. Tighten shadows on contact, give translucent surfaces real detail to refract and keep type in focus against calm ground. Grade mixed imagery into a shared light and let the edit act on it. Resistance, wear or a human gesture can give an intangible process weight.
 
-## Rhythm, mood, and endings
+## Direct the viewpoint
 
-- **Motivate every move and animate the signified.** Give every move a cause (impulse, reaction, or gaze handoff) and keep non-essential neighbors still rather than animating whole grids simultaneously. Let trajectory, anticipation, pause, and reaction carry weight, and let type or form enact the turn's meaning directly.
-- **Use alive holds and earned stillness.** Keep mid-film reading holds active as **alive holds**, reserving true stillness for the settled closing hold or an explicit editorial pause.
-- **Build rhythmic contrast.** Break speed with deliberate pauses and phrasing shifts. Compress list staggers after the first readable items, slow cadence to build weight, and alternate full-frame shifts with tight local detail. Where the visual world invites it, contrast stepped timing against smooth physical camera and light motion.
-- **Calibrate tone and emotional vector.** Express bold, energetic, or quiet through cut precision, scale contrast, and rhythmic contrast. Match emotional register to the subject's actual scale unless irony or deadpan is the brief, ensure the central metaphor respects audience agency and craft, and let the subject or human moment lead when heavy branding erodes trust.
-- **Keep motifs coherent and endings earned.** Vary returning rules in scale, direction, or role, and anchor style shifts inside one film to a clear structural axis (eras, voices, or product states) unless collage is the brief. Choreograph the ending backwards from the mark so the final lockup emerges from the closing object, phrase, or payoff with no redundant second reveal; give invented brands a mark with a real visual idea.
+Where is the viewer in relation to the action? Height, distance and angle can make the same event feel witnessed from safety, shared from inside or aimed at us. Choose the view that gives the decisive relationship room to read. A frame edge can withhold information as deliberately as a cut.
+
+- **Hold** when the frame is the reference. Let the subject cross it, leave it empty or barely change. A moving background can erase the small difference the audience came to see.
+- **Move** when the journey changes what we know or feel. Tracking can put us beside a subject but cancel its apparent speed. Let a landmark pass or the subject gain ground in frame. A change of position reveals depth through parallax and occlusion. Zooming from the same spot changes scale while preserving perspective.
+- **Cut** when the jump itself matters. A continuous retreat can reveal the destination too soon. A cut can deny us the distance we needed to feel. Choose which experience to preserve.
+
+For a move, direct the moment of discovery. Leading an action builds expectation, arriving with it stresses impact, following late lets the viewer notice first. Watch where the eye goes at peak speed and what is left in frame when the move ends. If a foreground edge steals the event, change the route or its timing. If a well-placed still view already gives the same experience, it can carry the shot.
+
+## Shape time and feeling
+
+- **Motivation.** Would removing the busiest move cost the viewer a sense of weight, a shift of gaze or an emotional beat? If the same thing still lands at the same instant, the move may be competing with it. A stable reference can make a tiny change visible.
+- **Holds.** What is still happening for the viewer? Reading, anticipation, dread or recognition can deepen in absolute stillness. A settling tail, continuing push or live state can keep pressure on a beat. If the hold only fills time, change the phrase around it.
+- **Rhythm.** A delay reads as hesitation when we know when the next event was due. Let the audience learn a pattern before breaking it and hear or see enough of its return to recognize it. If an interval itself carries information, make it perceptible against a reference that survives the edit. Compress repeated gestures once understood, or let each return take longer to build weight. A stepped subject against continuous light or camera motion can put two rhythms in the same shot.
+- **Tone.** Match the scale of the emotion to the subject unless irony or deadpan is intended. Check who has agency in the metaphor. Let a human moment lead where branding would undercut trust. Keep shifts of style legible through changes in era, voice or state unless collage itself is the idea.

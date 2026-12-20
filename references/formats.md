@@ -1,14 +1,12 @@
 # Formats
 
-Each block holds all rules for that format in one home.
-
 ## Launch or brand film
 
-Establish the promise early, prove it with one connected transformation (with a midpoint shift when runtime warrants it), and resolve cleanly on the mark.
+Connect the promise to a visible consequence. When a mark closes the film, let the audience recognize what it stands for by then.
 
 ## Feature update or product walkthrough (Real UI)
 
-Lead with the visible difference. Preserve real UI sequence, context, and state transitions; compress routine navigation and hold results long enough to register.
+Lead with the visible difference. Preserve the actual sequence and states. Compress routine navigation and hold results long enough to register.
 
 - **Real context and data**: keep recognizable headers, neighbors, and real focus, pressed, and committed states, simplifying surrounding chrome only deliberately. Use specific, irregular domain data.
 - **Consequential interactions**: give every action an approach, contact-frame reaction, interdependent consequences (state change, layout reflow, updated summary), and a held result.
@@ -21,27 +19,21 @@ Pose one clear question, make the evidence itself move, shift composition when t
 
 ## Seamless loop
 
-All loop constraints in one place:
-
-- **Frame boundary**: frame `N - 1` sits one normal motion step before frame `0` (never duplicate `0`), with no end card, seam, or flash.
+- **Frame boundary.** Frame `N - 1` sits one normal step before frame `0`. Render the period once, excluding the duplicate endpoint. A deliberate hold can span the wrap.
 - **Periodic math and tails**: every periodic cycle divides loop length evenly, constant-motion cycles stay steady across the wrap, and damped springs or exponential follower tails retire cleanly before the boundary.
 - **Encoding**: close GOPs at the loop boundary (see [encoding.md](encoding.md)).
-- **Audio**: use equal-gain crossfades for phase-coherent loops, apply micro-ramps at the wrap seam, and inspect decoded AAC `elst` priming/padding for wrap clicks or gaps (see [sound.md](sound.md)).
-- **Verification**: inspect frames `N - 1`, `0`, and `1` side by side on the decoded export.
+- **Audio when present.** Apply the [mix guidance](sound.md#mix-loudness-and-verification) and check decoded AAC edit-list (`elst`) priming and padding for wrap clicks or gaps.
+- **Verification.** Inspect frames `N - 1`, `0`, and `1` side by side on the decoded export. Check the wrap for a seam, flash or intrusive end card.
 
 ## Logo sting
 
-Make the mark the subject from frame `0`, resolving into a clean hold or deliberate handoff. Use the short/sparse loudness rule in [sound.md](sound.md).
+Make the mark the subject from frame `0`, resolving into a clean hold or deliberate handoff. For scored stings use the [short mix guidance](sound.md#mix-loudness-and-verification).
 
 ## Vertical or square teaser
 
-Recompose natively for the frame axis rather than cropping landscape. Keep critical copy and controls clear of top and bottom chrome and the right-edge action rail, and tighten lines for mobile viewing.
+Compose natively for the frame axis. On mobile feeds, tighten lines and keep critical copy and controls clear of top and bottom chrome and the right-edge action rail.
 
 ## Series
 
 - **Distinct products**: compare sibling films with names swapped; redesign any interchangeable argument, rhythm, or score.
 - **Single-brand episodic**: keep deliberate recurring visual or sonic motifs where cohesion serves the brand.
-
-## Storyboard or concept gate
-
-Deliver the requested boards and stop for approval. Show real copy, key poses, and critical transition handoffs marking where **eye-trace** starts and lands.

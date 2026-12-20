@@ -2,7 +2,7 @@
 
 ## Cameras and framing
 
-- **Exponential 3D dollies**: interpolate perspective dolly distance exponentially (or couple focal length proportionally to distance for dolly-zooms) rather than linearly in depth.
+- **Dolly speed.** At fixed focal length, a frontal subject's projected size varies inversely with depth. A constant-speed approach accelerates the apparent growth near the subject. Use that rush deliberately, or interpolate depth exponentially for equal scale ratios in equal time. For a dolly zoom, vary focal length in proportion to subject depth to hold its size while the background changes.
 - **Bounding-axis FOV**: when recomposing a 3D camera across aspect ratios, derive field of view from the axis bounding the subject rather than keeping vertical FOV fixed.
 
 ## Depth and coplanar surfaces
