@@ -17,7 +17,9 @@ Direct what the viewer notices, expects and feels over time. Judge the result by
 
 ## Ground the work
 
-Use the brief and local materials to establish audience, destination, sound conditions, duration, format and approved choices. Inspect available assets, fonts, tokens and specs yourself. Choose open creative and technical details, including a suitable renderer and delivery standard. Ask only for missing essentials or decisions the user reserved, with a recommendation where possible. If the user is unreachable, state the block and continue only independent work.
+Use the brief and local materials to establish audience, destination, sound conditions, duration, format and approved choices. Inspect relevant assets, fonts, tokens and specs yourself. For a fresh concept, start with the subject’s primary assets. Consult prior treatments when the brief calls for a reference, continuity or contrast, or when they supply necessary evidence.
+
+Choose open creative and technical details, including a suitable renderer and delivery standard. Ask only for missing essentials or decisions the user reserved, with a recommendation where possible. If the user is unreachable, state the block and continue only independent work.
 
 - **Evidence.** Verify claims, names and numbers. Use the actual product's mark, current UI states and primary assets. Never invent proof, infer behavior or substitute a parent or integration brand. If required evidence is missing, request it or obtain approval for a clearly labeled stand-in or storyboard.
 - **Privacy and rights.** Keep real accounts, secrets, personal data, private clips and unlicensed media out of frames and packages. Confirm terms for fonts, marks, footage, music and SFX before use. Exclude source files whose redistribution is restricted.
@@ -50,7 +52,7 @@ Before building the rest of the timeline, render the opening and the passage the
 
 For an open visual decision, compare the strongest alternatives **in pictures** before committing. Rough frames at viewing size can settle a question of hierarchy. For a question of timing, try the same action with different phrasing. Reuse the proof and hold unrelated choices steady. Choose for the intended impression, including what each option sacrifices. Keep these studies internal unless requested.
 
-Read the decoded proof at viewing size before zooming in. Does the intended impression beat the competing reading? If the key event only becomes clear in a close inspection, change its staging or the time available to see it and prove it again. At physical contact, inspect silhouettes just before, during and after impact.
+Read the decoded proof at viewing size before zooming in. Does the intended impression beat the competing reading? If the key event only becomes clear in a close inspection, change its staging or the time available to see it and prove it again. At physical contact, inspect silhouettes and frame-to-frame spacing just before, during and after impact. Does the response fit the incoming speed, the material and the intended force?
 
 ## Build and verify
 
