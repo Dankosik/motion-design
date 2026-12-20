@@ -33,7 +33,7 @@ Give the viewer the destination, sound conditions and cut first. Withhold the in
 
 Give the reviewer the brief, mechanical results, overview, consecutive frames, native crops and the relevant [editorial](../SKILL.md#direction) and [production](../SKILL.md#tight-proof) references.
 
-> Check gaze across cuts, transition joins and halfway poses, typography and clearance, UI sharpness and ghosts, blur, compositing, alpha, color and compression. Trace apparent glitches back to their cause. Where audio is present, check sync at perceived attacks, headroom and the relationship between sound and picture. Distinguish an intentional break in continuity from a broken frame.
+> Check gaze across cuts, transition joins and halfway poses, typography and clearance, UI sharpness and ghosts, blur, compositing, alpha, color and compression. For camera work, follow a subject and a background landmark through the decisive moment. Did the viewpoint reveal, conceal or distort the relationship the brief depends on? Trace apparent glitches back to their cause. Where audio is present, check sync at perceived attacks, headroom and the relationship between sound and picture. Distinguish an intentional break in continuity from a broken frame.
 
 ## Resolve and report
 

@@ -24,7 +24,7 @@ Use the brief and local materials to establish audience, destination, sound cond
 
 ## Direction
 
-Read [direction and taste](references/direction-and-taste.md) before choosing the visual idea. Read only the rows that affect a decision at hand.
+Read [direction and taste](references/direction-and-taste.md) before choosing the visual idea. When framing is open, decide where the viewer belongs before choosing a camera path or a cut. Read only the rows that affect a decision at hand.
 
 | Decision | Read |
 | --- | --- |

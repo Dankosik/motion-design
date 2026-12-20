@@ -22,9 +22,19 @@ What does the viewer have time to learn before the film asks them to notice a di
 ## Compose for the eye
 
 - **Eye-trace** is the path of attention within and between shots. Trace it through the actual action. A small, sudden onset can steal a cut from a much larger subject. Quiet competitors while the eye is reading. Across cuts meet the outgoing gaze or allow time to find the new focus.
-- **Poster frame.** Look at a decisive moment away from the title and end cards. If the key detail reads as decoration, give it room, contrast or a change of scale. If a close-up loses the relationship that makes it meaningful, pull back or keep a landmark. A locked composition can make the smallest displacement consequential.
+- **Poster frame.** Look at a decisive moment away from the title and end cards. If the key detail reads as decoration, give it room, contrast or a change of scale. If a close-up loses the relationship that makes it meaningful, pull back or keep a landmark.
 - **Words and picture.** Give each a job. Type can perform the action itself. Where the image proves a change, copy can supply the implication. Test split phrases in sequence and in isolation for unintended meanings. Count reading time from when the eye arrives and the ink is legible, allowing for unfamiliar terms and numbers.
 - **Color and material.** Derive type, palette and motion from the subject. Keep accents consistent enough to track states. Tighten shadows on contact, give translucent surfaces real detail to refract and keep type in focus against calm ground. Grade mixed imagery into a shared light and let the edit act on it. Resistance, wear or a human gesture can give an intangible process weight.
+
+## Direct the viewpoint
+
+Where is the viewer in relation to the action? Height, distance and angle can make the same event feel witnessed from safety, shared from inside or aimed at us. Choose the view that gives the decisive relationship room to read. A frame edge can withhold information as deliberately as a cut.
+
+- **Hold** when the frame is the reference. Let the subject cross it, leave it empty or barely change. A moving background can erase the small difference the audience came to see.
+- **Move** when the journey changes what we know or feel. Tracking can put us beside a subject but cancel its apparent speed. Let a landmark pass or the subject gain ground in frame. A change of position reveals depth through parallax and occlusion. Zooming from the same spot changes scale while preserving perspective.
+- **Cut** when the jump itself matters. A continuous retreat can reveal the destination too soon. A cut can deny us the distance we needed to feel. Choose which experience to preserve.
+
+For a move, direct the moment of discovery. Leading an action builds expectation, arriving with it stresses impact, following late lets the viewer notice first. Watch where the eye goes at peak speed and what is left in frame when the move ends. If a foreground edge steals the event, change the route or its timing. If a well-placed still view already gives the same experience, it can carry the shot.
 
 ## Shape time and feeling
 
