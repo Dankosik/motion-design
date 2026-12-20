@@ -1,13 +1,11 @@
 # Encoding and Delivery
 
-Read before exporting the master deliverable.
-
 ## Color pipeline and alpha parity
 
 - **Convert wide-gamut sources explicitly**: linearize and convert Display P3 captures or wide-gamut CSS/WebGL buffers into SDR Rec.709 primaries and gamut explicitly, not matrix and range alone.
 - **Convert range upstream of tagging**: convert full-range RGB into limited-range Rec.709 pixels before tagging, and tag standard Rec.709 (`1-1-1`) for web SDR delivery rather than baking macOS ColorSync gamma workarounds that crush shadows elsewhere.
 - **Match transparent video alpha**: on ProRes 4444 or alpha WebM, match encoded pixel alpha (straight vs. premultiplied) explicitly to container metadata and downstream compositing.
-- **Verify on a tight proof**: confirm container color boxes and elementary bitstream headers agree against source neutrals and brand hues, and inspect alpha matte fringes.
+- **Verify on the proof.** Compare container color boxes and elementary stream headers independently with the delivery target. Both can agree on unspecified primaries and transfer (`2-2-1`). If FFmpeg loses them, set the converted frame properties explicitly after filtering (`setparams`) and recheck. Tags describe pixels. Check the conversion itself against source neutrals, brand hues and alpha edges.
 
 ## 4:2:0 chroma, dithering, and rate control
 
@@ -17,5 +15,5 @@ Read before exporting the master deliverable.
 
 ## Workstation headroom and chunked renders
 
-- **Protect resources and known-good builds**: check RAM, CPU/GPU load, and disk space before heavy renders, serialize competing encodes, cache static layers or shaped text, iterate at lower preview resolution, and keep the last known-good export until its replacement passes [review.md](review.md).
+- **Protect resources and known-good builds.** Check RAM, CPU/GPU load and disk before heavy renders. Serialize competing encodes, cache static layers or shaped text and iterate at preview resolution. Keep the last known-good export until its replacement passes [review](review.md).
 - **Split chunks silent and mux once**: cut long renders at scene boundaries, render video segments silent (checking PTS/DTS and grain continuity across joins), and mux one continuous 48 kHz audio track aligned to picture start so per-chunk AAC priming cannot introduce seam clicks or cumulative A/V drift.

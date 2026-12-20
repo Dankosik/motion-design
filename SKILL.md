@@ -6,72 +6,56 @@ license: MIT
 
 # Motion Design
 
-Deliver a playable video and rebuildable source outside this skill folder, or stop at the requested gate (concept, storyboard, or cut review). Motion carries the argument rather than decorating static slides. When format is open, use a clean standard for the destination (such as 1920x1080 at 60p for landscape web) and compose natively for portrait or square when requested. Pick whichever renderer fits the brief and environment (Remotion, HTML/Canvas/WebGL, Skia, Three.js, Manim, FFmpeg, or a native editor).
+Direct what the viewer notices, expects and feels over time. Judge the result by what comes across without your explanation.
 
-## Pick a branch
+## Start with the requested deliverable
 
-- **Concept or storyboard gate**: run Phase 1, deliver boards with real copy, key poses, and **eye-trace** handoffs, then stop for approval.
-- **Build or revise a film**: run Phases 1 through 4 in order.
-- **Review an existing cut**: read [review.md](references/review.md) directly. Inspect the decoded file and report findings without editing source unless asked.
+- **Review a cut** → use [review](references/review.md) before inspecting the export. Return its two separate timestamped reports and stop. Edit only when asked.
+- **Revise a cut** → [review the original](references/review.md) **before** planning the fix. Preserve what works. Take the requested change through direction, proof, build and review.
+- **Concept or storyboard** → finish direction, deliver the requested concept or boards and stop for approval.
+- **Make a film** → carry direction through a decoded proof to a verified, playable movie and rebuildable source outside this skill folder.
 
-## Vocabulary
+## Ground the work
 
-Use these terms consistently across direction, build, and review:
+Use the brief and local materials to establish audience, destination, sound conditions, duration, format and approved choices. Inspect available assets, fonts, tokens and specs yourself. Choose open creative and technical details, including a suitable renderer and delivery standard. Ask only for missing essentials or decisions the user reserved, with a recommendation where possible. If the user is unreachable, state the block and continue only independent work.
 
-- **Logo-swap test**: covering the mark must not let a competitor drop in unchanged.
-- **Poster frame**: a key story beat that holds up as a composed still with real focal craft.
-- **Eye-trace**: where the viewer's gaze lands and travels within a shot and across cuts.
-- **Alive hold**: a mid-film reading pause kept subtly active via a settle tail, purposeful push, or live product state, never a dead freeze or aimless drift.
-- **Tight proof**: a short, cheap render of the opening and hardest transition, decoded and inspected before building the full timeline.
-- **First-look**: judging the cut as an outsider without author context, checking picture on mute and at phone width first unless the brief targets an audio-led or large-screen-only destination.
+- **Evidence.** Verify claims, names and numbers. Use the actual product's mark, current UI states and primary assets. Never invent proof, infer behavior or substitute a parent or integration brand. If required evidence is missing, request it or obtain approval for a clearly labeled stand-in or storyboard.
+- **Privacy and rights.** Keep real accounts, secrets, personal data, private clips and unlicensed media out of frames and packages. Confirm terms for fonts, marks, footage, music and SFX before use. Exclude source files whose redistribution is restricted.
 
-## Build phases
+## Direction
 
-### Phase 1: Ground and align
+Read [direction and taste](references/direction-and-taste.md) before choosing the visual idea. Read only the rows that affect a decision at hand.
 
-Read [direction-and-taste.md](references/direction-and-taste.md). Look up facts yourself from the environment (marks, tokens, current UI states, fonts, specs, footage). Ask the user only for decisions or unavailable primary assets, pairing each question with a recommended default. When direction is open, propose 2 to 3 structurally distinct visual spines (different mechanics, not color tweaks) and recommend one.
-
-**Done when**: brief constraints, primary sources, and visual spine are settled. Stop here on a concept or storyboard gate.
-
-### Phase 2: Tight proof
-
-Render a **tight proof** covering the opening and hardest transition or contact at target cadence. Decode and visually inspect the frames before writing the rest of the timeline. Fix clarity before optical polish; hold timing, framing, and audio constant in A/B comparisons.
-
-**Done when**: proof frames are decoded and verified for clarity, **eye-trace**, and target viewing width.
-
-### Phase 3: Build, score, and encode
-
-Build the full timeline and score, opening only the optional branch references below that your film enters. Read [encoding.md](references/encoding.md) before exporting the master.
-
-**Done when**: the final encoded file and rebuildable source exist outside this skill folder.
-
-### Phase 4: Verify and review
-
-Read [review.md](references/review.md) and run both gates on the final decoded file:
-
-1. **Mechanical gate** (`ffprobe`/`ffmpeg`, red/green): every failing check blocks handoff.
-2. **Two-axis review** (`Story & First-Look` and `Craft & Decoded Quality`) via fresh-context subagents using the briefs in [review.md](references/review.md). Report both axes separately; never merge them.
-
-**Done when**: mechanical checks pass, decoded frames (including consecutive transition frames) are inspected, and every check left for human sight or hearing is explicitly named.
-
-## Optional branch references
-
-Open a reference only when the work enters that branch:
-
-| When working on | Read |
+| Decision | Read |
 | --- | --- |
-| Specific formats: launch, product walkthrough and real UI, explainer, seamless loop, sting, vertical, series, storyboard | [formats.md](references/formats.md) |
-| Cuts, continuity, exits, motion blur, determinism, or kinetic typography | [editing-and-type.md](references/editing-and-type.md) |
-| Code-rendered 2D math, speed ramps, splines, linear/perceptual color, alpha compositing, resampling, or vector morphs | [code-graphics.md](references/code-graphics.md) |
-| 3D cameras, depth buffers, orientations/rails, shaders, or SDFs | [3d-and-shaders.md](references/3d-and-shaders.md) |
-| Music, silence, SFX alignment, audio-reactive motion, loudness, or audio rights | [sound.md](references/sound.md) |
+| Launch, real UI, explainer, loop, sting, portrait, square or series structure | [Formats](references/formats.md), matching sections |
+| Before locking picture timing to music, cues or rests, or choosing audio assets | [Sound](references/sound.md) |
+| Planning cuts, type, exits or cadence | [Editing and type](references/editing-and-type.md), matching sections |
 
-## Non-negotiables
+Direction is ready when the sources support the idea and you can trace the viewer's attention through the decisive change or the pattern that sustains a loop. For a storyboard, show the key poses as timed panels with actual copy where used and where the eye lands across transitions. On open briefs show the alternatives and recommendation with the boards.
 
-- **Primary evidence**: ground real products in actual assets, current UI states, and the specific product's real mark (never confusing a parent brand or integration with the product). Verify factual claims, names, and numbers; never fabricate proof or metrics. When required marks, UI, or facts are unavailable, ask or get approval for a labeled stand-in or storyboard rather than redrawing marks from memory or guessing behavior.
-- **Provenance**: label real captures, reconstructed UI, artistic visualizations, fictional concepts, and licensed recordings versus synthesized, AI-generated, or placeholder audio in the handoff.
-- **Privacy and rights**: keep real accounts, secrets, personal data, private clips, and unlicensed media out of frames and packages, and omit third-party source files whose licenses restrict redistribution. Confirm license terms for music, SFX, fonts, marks, and footage, and include concise credits (author/artist, title, source, license, material edits).
+## Tight proof
+
+Before implementing the proof, open the relevant production guidance.
+
+- Frame-stepped rendering or motion blur → [Editing and type](references/editing-and-type.md)
+- Procedural motion, splines, color, compositing, resampling or vector morphs → [Code graphics](references/code-graphics.md)
+- 3D cameras, depth buffers, rails, shaders or SDFs → [3D and shaders](references/3d-and-shaders.md)
+- Repeating high-contrast patterns or flashes → [photosensitivity checks](references/review.md#mechanical-gate) while framing the proof
+- First export → [Encoding](references/encoding.md)
+
+Before building the rest of the timeline, render the opening and hardest transition, contact or timing change cheaply at target cadence. Include enough lead-in and aftermath to see what the viewer expects and what actually happens.
+
+Decode and inspect at the intended viewing size. If the story depends on a cause, can you see what made the change happen before the reaction gives it away? At physical contact, check the actual silhouettes just before, during and after impact. If timing carries meaning, what lets the viewer recognize the interval?
+
+If the event only reads when paused, adjust staging, contrast or time and prove it again before polishing. In comparisons hold everything except the decision under test constant.
+
+## Build and verify
+
+Finish the timeline, intended sound or silence, and master. Run the [mechanical checks and both independent reviews](references/review.md) on the final export.
 
 ## Handoff
 
-Lead with the deliverable (playable video, boards, or two-axis timestamped critique), then what was verified directly versus left for human review, rebuildable source or commands, and credits where applicable.
+Lead with the requested deliverable. Identify what was checked directly and what still needs human review. For a film, include editable source and how to rebuild it, identifying any inputs the recipient must supply separately.
+
+Distinguish captures, reconstructions, artistic visualizations and fiction, and licensed recordings, synthesis, AI audio and placeholders. Credit applicable work with author, title, source, license and material edits.

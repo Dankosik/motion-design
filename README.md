@@ -1,20 +1,20 @@
 # motion-design
 
-A lightweight, renderer-agnostic skill for directing, building, scoring, and reviewing rendered motion-design videos with modern coding agents.
+Direct, build, score and review rendered motion-design videos with a coding agent. The test is what a viewer can follow or feel without hearing the pitch.
 
-**Give the agent clear visual intent, a shared vocabulary, tight feedback gates, and independent decoded-output review. Leave the renderer and implementation choices to the agent.**
+A stalled clock can look broken in a still. To make someone feel relief when it starts again, the film has to give them time to expect a tick, miss it and trust the rhythm again. That decision belongs to the director, whatever renders the frames.
 
-## Why this exists
+## When to use it
 
-Heavy motion-design kits ship hundreds of kilobytes of rigid checklists, banned-cliche lists, and bespoke wrapper scripts. Modern models do not need a hardcoded font ban or a lecture on physics they already know; they fail for sharper, operational reasons:
+Invoke `motion-design` by name or let your agent choose it for a rendered video task. Use your app's animation workflow for interactive UI.
 
-- jumping straight to code on the first generic opener instead of exploring structurally distinct visual spines;
-- building an entire timeline before proving the opening and hardest transition on a short decoded render;
-- losing **eye-trace** across cuts, leaking alpha/encoding artifacts (`4:2:0`, non-isolated fades, `elst` gaps), or aligning SFX to file start instead of the **perceived attack**;
-- fabricating product UI, brand marks, or factual claims instead of grounding in primary sources;
-- signing off from exit codes or authoring-session bias instead of running mechanical `ffprobe`/`ffmpeg` gates and a fresh-context, two-axis review on decoded frames.
-
-`motion-design` distills those failure modes into a compact, branch-disclosed skill (zero bundled runtime scripts) that works with Remotion, HTML/Canvas/WebGL, Skia, Three.js, Manim, FFmpeg, or native editors.
+| Ask for | Expect |
+| --- | --- |
+| A concept | A visual idea that fits the audience and the material. Production waits for approval. |
+| A storyboard | Timed key poses, real copy where needed and a path for the eye to follow. Production waits for approval. |
+| A finished film | A playable file, editable source, rebuild instructions, credits and an account of what was actually checked. |
+| A cut review | Separate story and craft findings tied to moments in the export. Your original stays untouched. |
+| A revision | An inspection of the original, a scoped change and a fresh check of the result. |
 
 ## Quick start
 
@@ -38,24 +38,28 @@ invitation changes when switching from a new client to a close friend. Deliver
 an editable project and a playable 1080p60 MP4 that reads clearly on mute.
 ```
 
-## What's inside
+For real products, provide access to the current screens, approved mark, evidence for claims and cleared media. Say which decisions you have already made and where you want approval. Leave the rest to the agent.
 
-- [SKILL.md](SKILL.md): branch router (concept/storyboard, build, cut review), shared leading-word vocabulary, 4 build phases with binary completion criteria, non-negotiable truthfulness/privacy/rights rules, and branch pointers.
-- [Direction and Taste](references/direction-and-taste.md): Design-It-Twice visual spines, copy/picture split, **eye-trace**, **logo-swap test**, **poster frame**, **alive holds**, pacing contrast, and earned endings.
-- [Formats](references/formats.md): co-located rules per format: launch, product walkthrough and real UI, explainer, seamless loop (motion, GOP, audio, and `N-1/0/1` check in one home), logo sting, vertical/square, series, and storyboard gate.
-- [Editing, Motion, and Typography](references/editing-and-type.md): cut priority hierarchy, continuity, asymmetric exits, directional motion blur, spatiotemporal aliasing, frame/runtime determinism, and kinetic typography.
-- [Code Graphics, Math, and Compositing](references/code-graphics.md): phase integration, fixed-step damping, arc-length splines, coupled 2D pan/zoom, linear light and `Oklab`/`Oklch`, associated alpha and isolated groups, low-ringing resampling, and vector morph topology.
-- [3D and Shaders](references/3d-and-shaders.md): exponential dollies, bounding-axis FOV, reversed-Z depth, quaternion SLERP and parallel-transport rails, and shader/SDF/MSAA guards.
-- [Sound](references/sound.md): music structure, silence, selective **synchresis**, **perceived attack** and `ITU-R BT.1359` sync, 48 kHz clocks, perceptual fades, full-mix vs. short/sparse loudness, 100 ms mono checks, and rights.
-- [Encoding and Delivery](references/encoding.md): Display P3 to Rec.709 conversion, `1-1-1` tagging, alpha parity, `4:2:0` luminance contrast, >8-bit dithering, quality-targeted scene-cut GOPs, and silent chunked renders.
-- [Verification and Cut Review](references/review.md): red/green `ffprobe`/`ffmpeg` mechanical gate, multi-scale decoded frame extraction, and independent fresh-context two-axis review (`Story & First-Look` vs. `Craft & Decoded Quality`).
+## Common questions
+
+**Do I need a particular renderer?**
+
+Choose one that suits your pipeline or let the agent choose. The [skill](SKILL.md) includes guidance for code and video pipelines. It ships no renderer, assets or runtime scripts.
+
+**What does verification cover?**
+
+The [review](references/review.md) uses FFmpeg and ffprobe on the export, direct visual inspection and separate reviewers in fresh contexts. Full verification depends on what the host can decode, show, play and delegate. A waveform can locate an attack. Someone still needs to hear how it sits against the picture. The handoff should make any such limits clear.
+
+**Can a silent or almost motionless film work?**
+
+Yes. A pause can give you time to read, anticipate a change or notice that something expected never happens. A continuous loop can hold one rhythm throughout.
 
 ## It's working if
 
-- On an open brief, the agent gathers local facts itself, proposes 2 to 3 structurally different visual spines, and stops on a **tight proof** before building the full timeline.
-- On a pure 2D film, the agent never loads `3d-and-shaders.md`.
-- On a seamless loop, every motion, GOP, `elst`, and `N-1/0/1` check comes from one file (`formats.md`).
-- On final delivery or cut review, the agent runs mechanical `ffprobe`/`ffmpeg` checks on the decoded file and reports `Story & First-Look` and `Craft & Decoded Quality` separately from a fresh context.
+- You can point to the moment the idea lands and what led your eye there.
+- A real product behaves as it does in the supplied evidence. Missing proof leads to a specific request.
+- A reviewer can identify what to keep as well as what to change, and show you where a problem occurs.
+- You can rebuild the delivered cut from the source and identified inputs.
 
 ## Credits and inspiration
 

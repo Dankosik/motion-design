@@ -1,55 +1,42 @@
 # Verification and Cut Review
 
-Code exiting zero or passing type-checks is not proof. Every check below runs on the **actual decoded output file**.
+Judge the actual export. A build log, source preview or contact sheet alone cannot establish what survives playback. Work from the brief, the intended viewing conditions and the available primary evidence.
 
-## 1. Mechanical gate (`ffprobe` and `ffmpeg`)
+## Mechanical gate
 
-Run on the encoded export before visual review. Every applicable failure blocks handoff:
+Run applicable checks with `ffprobe` and `ffmpeg` before visual review. Failures block delivery of a finished film. On an existing cut they are findings to report, including anything that prevented further inspection.
 
-- [ ] **Compatibility**: standard web/QuickTime MP4 uses 8-bit `yuv420p` H.264, even dimensions, standard AAC audio, and `+faststart` (unless 10-bit/HDR, alpha, or a mezzanine codec was requested).
-- [ ] **Stream and sync parity**: exact duration, decoded frame count, constant target fps, matching decoded A/V start times and lengths (accounting for codec granularity and valid `elst` priming), clean seeking, and container/bitstream color metadata agreement. Inspect `elst` priming/padding on loops and tight sync points.
-- [ ] **Cadence and glitch scans**: verify frame-to-frame deltas during continuous motion (catch unintended repeated-frame judder) and scan the full timeline for single-frame diff spikes between overview samples.
-- [ ] **Photosensitive safety (`WCAG 2.3.1` / `ITU-R BT.1702`)**: no rapid luminance flashes (>3/s over large areas), no rapid transitions to or from saturated red even at near-constant luminance, and no large high-contrast regular stripes or grids (>5 moving/oscillating/reversing light-dark pairs; >8 stationary).
-- [ ] **Audio signals** (when audio is present): decoded stream present, post-encode loudness and true peak (`< -1 dBTP`), worst ~100 ms mono drop, and silence/clipping bounds (see [sound.md](sound.md)).
+- **Playback.** Match the requested container, codec, dimensions and sound. Standard web or QuickTime MP4 uses 8-bit `yuv420p` H.264, even dimensions, fast start and AAC when scored. Respect explicit HDR, 10-bit, alpha and mezzanine targets.
+- **Timing.** Verify exact duration, decoded frame count, constant target cadence, clean seeking and matching decoded A/V starts and lengths, allowing for codec granularity and valid edit lists. Check priming and padding at tight sync points. Compare container and bitstream color metadata.
+- **Glitches.** Scan frame deltas throughout for one-frame spikes and repeats during continuous motion. Inspect suspects against neighboring frames and intended holds. For seamless loops include the wrap in temporal checks and apply the [loop checks](formats.md#seamless-loop).
+- **Photosensitivity.** Check the whole sequence for large-area luminance flashes (more than three in any one second), rapid transitions to or from saturated red even at similar luminance, and large high-contrast regular patterns (over five moving, oscillating or reversing light-dark pairs, over eight stationary). Treat these as hazard screens. A simple frame-difference scan cannot certify [WCAG 2.3.1](https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html) or [ITU-R BT.1702](https://www.itu.int/rec/R-REC-BT.1702/en) compliance.
+- **Sound expected or present.** Verify the intended track or silence. Run the [decoded mix checks](sound.md#mix-loudness-and-verification), including true peak below −1 dBTP. Flag missing audio even when the file plays.
 
-## 2. Visual extraction
+## Inspect the decoded cut
 
-Extract and inspect frames from the decoded export:
+- Watch at intended speed and size when possible. Start muted unless sound leads. Check phone width unless the destination is large-screen-only. On sound-led cuts check that the picture still guides attention. Listen for what lands differently with sound.
+- Use an overview sheet to locate the arc and compare the quietest and busiest passages. Inspect full-size key poses and mid-action frames for focal hierarchy, UI detail, crops and legibility. Check the opening for stray black or unintended stasis and the ending for drift, carets, imbalance and clipped tails.
+- Inspect consecutive frames across every demanding transition, mask and contact. Isolate shimmer or stepping with native crops or consecutive scanlines. During repairs disable bloom or blur temporarily to expose geometry, seating, anchor and shader faults.
+- State exactly what you saw, measured or heard. If only frames were available, leave real-time rhythm unverified. If a required check or independent review is unavailable, name it as outstanding. Self-review cannot stand in for a fresh viewer.
 
-- **Overview contact sheet**: check arc, silhouette variety, and pacing contrast (quietest vs. busiest stretches unless a short sting or steady loop calls for uniform cadence).
-- **Full-size stills (including mid-beat frames)**: check UI detail, clean crops, focus, and **poster frame** quality alongside resting poses.
-- **Consecutive transition frames**: inspect consecutive frames across every demanding transition, mask, or contact.
-- **Phone width**: check legibility at phone width unless the brief is large-screen-only.
-- **Boundaries**: verify opening frames (no unintended black flash or frozen start) and closing hold (optical balance, no stray caret, late drift, or clipped tail). For seamless loops, inspect frames `N - 1`, `0`, and `1` side by side.
-- **Defect isolation**: inspect shimmer or stepping on 1:1 native crops or stacked consecutive scanlines rather than downscaled previews or browser seeks. Temporarily disable bloom and motion blur when isolating geometric, seating, anchor, or shader faults.
+## Independent review
 
-## 3. Independent two-axis review
+Start each review subagent in a separate **fresh context**. Give them access to the export and relevant decoded evidence. Leave out author explanations and the other review. Ask for timestamp or frame, viewer consequence and targeted remedy for each issue. Separate brief violations from taste. Scope both briefs to direct inspection only, without invoking this skill or delegating further.
 
-Review along two separate axes so a strong render cannot mask a weak story and a strong concept cannot hide craft defects.
+### Story & First-Look
 
-Start every review subagent with a **fresh context window** and append this guard verbatim to every brief:
-`Do not invoke motion-design or spawn additional agents: perform this review directly.`
+Give the viewer the destination, sound conditions and cut first. Withhold the intended answer until they report their reading. Then supply the brief, sources and relevant [direction criteria](direction-and-taste.md).
 
-### Axis 1: Story, Brief, and First-Look
+> What drew your eye, what changed and what stayed with you? Where did you have to guess? Compare that first impression with the intended experience. Check whether the opening sets up the turn, the pauses do work and the ending lands. Can the subject be swapped out? Are words readable and pulling their weight? Flag unsupported claims, UI or provenance gaps against the supplied evidence.
 
-Pass the brief, contact sheet, key full-size and phone-width stills, and (if audio-led and audible) audio context. Prompt:
+### Craft & Decoded Quality
 
-> Judge this cut as an outside viewer (**first-look**). Check picture on mute first whenever the deliverable must stand without sound (and even on audio-led cuts, verify visual intent and **eye-trace**). Report with timestamps or frame numbers:
-> 1. Brief gaps, ungrounded product/UI claims, or provenance issues.
-> 2. Failures on the **logo-swap test**, **poster frame** bar, copy/visual redundancy, or phone-width legibility.
-> 3. Pacing contrast issues (dead freezes vs. **alive holds**, flat stretches, weak opening promise, unearned ending).
-> 4. The single concrete takeaway an outsider recalls.
+Give the reviewer the brief, mechanical results, overview, consecutive frames, native crops and the relevant [editorial](../SKILL.md#direction) and [production](../SKILL.md#tight-proof) references.
 
-### Axis 2: Craft and Decoded Quality
+> Check gaze across cuts, transition joins and halfway poses, typography and clearance, UI sharpness and ghosts, blur, compositing, alpha, color and compression. Trace apparent glitches back to their cause. Where audio is present, check sync at perceived attacks, headroom and the relationship between sound and picture. Distinguish an intentional break in continuity from a broken frame.
 
-Pass the mechanical gate output, consecutive transition frames, full-size stills/1:1 crops, and the relevant references ([editing-and-type.md](editing-and-type.md), [formats.md](formats.md), [code-graphics.md](code-graphics.md), [3d-and-shaders.md](3d-and-shaders.md), [sound.md](sound.md), [encoding.md](encoding.md)). Prompt:
+## Resolve and report
 
-> Inspect the decoded frames and mechanical checks strictly for craft and technical defects. Report each finding with timestamp or frame number, the defect, the broken invariant, and a targeted fix. Check **eye-trace** continuity, transition joins and halfway frames, motion blur, typography ink and clearance, UI ghosting and sharpness, compositing/alpha/color fringes, encoding artifacts, and audio sync/headroom.
+Report under separate `## Story & First-Look` and `## Craft & Decoded Quality` headings, even for a short critique. Name the worst outstanding issue on each axis, if any, and inspection limits. Never merge or rank findings across axes.
 
-### Aggregation rule
-
-Report under separate `## Story & First-Look` and `## Craft & Decoded Quality` headings. Never merge or rerank across axes. End with the worst issue *per axis* (if any) and state explicitly what could not be inspected directly (such as images or audio).
-
-## 4. Reviewing or revising an existing cut
-
-Run Sections 1 through 3 on the existing export first and preserve what works. Edit source only when asked. After any local fix, re-inspect the entire neighboring transition window on the newly decoded export so a repair never introduces an adjacent pop.
+For authorized edits, fix the cause of supported findings within scope. If the intended change was missed, locate the first moment attention diverged before adjusting later shots. Check the whole neighboring transition on the new decode and repeat the final checks on the file being handed over.

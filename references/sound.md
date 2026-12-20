@@ -5,7 +5,7 @@ Treat music, silence, and SFX as structural partners to the cut. On music-led or
 ## Music and silence
 
 - **Choose for structure, not mood alone.** Audition for phrasing, rhythmic density matching the subject's temperament, contrast, a usable rest or drop, a clear lift at the turn, and a real musical ending rather than a mid-bar fade.
-- **Handle missing music honestly.** When auditioning or licensed music is unavailable, never pass crude procedural synthesis off as a finished score. Use supplied stems, inspect energy and onsets on vetted recordings (marked provisional for human audition), or deliver a muted or swappable-stem cut.
+- **Missing music.** Use cleared stems or measure energy and onsets on vetted recordings pending audition. Label a synthesized sketch, replaceable stem or muted preview as provisional. Never present a placeholder as a finished score.
 - **Design silence and phrasing.** Let a breath, drop, or instrumentation shift carry major turns, and let sustained visual motion cross or lead accents rather than quantizing every cut to downbeats. Overlap music splice crossfades *before* the incoming downbeat, and keep the closing decay clear of stray SFX.
 
 ## SFX, sync, and audio-reactive motion
@@ -20,7 +20,7 @@ Treat music, silence, and SFX as structural partners to the cut. On music-led or
 - **Perceptual fades and click-free edits**: shape fades and ducking exponentially in amplitude (linear dB) or as smooth S-curves. Use equal-power crossfades for independent stems and equal-gain for phase-coherent loops. Add micro-ramps at hard trims, mutes, and loop seams, and strip DC offset.
 - **Separate full-mix and short/sparse loudness**: target roughly -15 to -14 LUFS integrated with true peak below -1 dBTP on full sustained web mixes (music comfortably beneath narration), re-measuring *after* lossy encoding. On short cuts, stings, and sparse UI tracks dominated by silence, do not normalize gated integrated `ITU-R BS.1770` LUFS up to a full-mix target; govern punch and headroom with short-term/momentary bounds and static gain staging instead. Carve competing frequency space rather than raising volume.
 - **Translation checks**: check stereo balance, quiet playback, and worst short-window (~100 ms) mono or bandwidth-limited fold-down drops, not just whole-track averages.
-- **Honest verification without ears**: when unable to listen directly, run objective checks (decoded stream presence, post-encode loudness/true peak, ~100 ms mono drops, attack timestamps, silence/clipping bounds) and flag un-auditioned track choice, musicality, tone, and mix balance for human listening.
+- **Decoded checks.** Measure track presence, loudness, true peak, short-window mono loss, attack timestamps, silence and clipping after encoding. Without playback, leave track choice, perceived sync, musicality, tone and mix balance for human listening.
 
 ## Rights
 
