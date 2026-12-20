@@ -32,7 +32,9 @@ Read [direction and taste](references/direction-and-taste.md) before choosing th
 | Before locking picture timing to music, cues or rests, or choosing audio assets | [Sound](references/sound.md) |
 | Planning cuts, type, exits or cadence | [Editing and type](references/editing-and-type.md), matching sections |
 
-Direction is ready when the sources support the idea and you can trace the viewer's attention through the decisive change or the pattern that sustains a loop. For a storyboard, show the key poses as timed panels with actual copy where used and where the eye lands across transitions. On open briefs show the alternatives and recommendation with the boards.
+Direction is ready when you know which impression matters most, what in the picture or sound will produce it, and what the viewer might read instead. Keep the choice open until the proof if it depends on scale or timing.
+
+For a storyboard, show the key poses as timed panels with actual copy where used and where the eye lands across transitions. On open briefs show the alternatives and recommendation with the boards.
 
 ## Tight proof
 
@@ -44,11 +46,11 @@ Before implementing the proof, open the relevant production guidance.
 - Repeating high-contrast patterns or flashes → [photosensitivity checks](references/review.md#mechanical-gate) while framing the proof
 - First export → [Encoding](references/encoding.md)
 
-Before building the rest of the timeline, render the opening and hardest transition, contact or timing change cheaply at target cadence. Include enough lead-in and aftermath to see what the viewer expects and what actually happens.
+Before building the rest of the timeline, render the opening and the passage the film depends on at target cadence. Include its setup and aftermath. Cover the hardest contact or transition too if it falls elsewhere.
 
-Decode and inspect at the intended viewing size. If the story depends on a cause, can you see what made the change happen before the reaction gives it away? At physical contact, check the actual silhouettes just before, during and after impact. If timing carries meaning, what lets the viewer recognize the interval?
+For an open visual decision, compare the strongest alternatives **in pictures** before committing. Rough frames at viewing size can settle a question of hierarchy. For a question of timing, try the same action with different phrasing. Reuse the proof and hold unrelated choices steady. Choose for the intended impression, including what each option sacrifices. Keep these studies internal unless requested.
 
-If the event only reads when paused, adjust staging, contrast or time and prove it again before polishing. In comparisons hold everything except the decision under test constant.
+Read the decoded proof at viewing size before zooming in. Does the intended impression beat the competing reading? If the key event only becomes clear in a close inspection, change its staging or the time available to see it and prove it again. At physical contact, inspect silhouettes just before, during and after impact.
 
 ## Build and verify
 

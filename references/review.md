@@ -27,7 +27,7 @@ Start each review subagent in a separate **fresh context**. Give them access to 
 
 Give the viewer the destination, sound conditions and cut first. Withhold the intended answer until they report their reading. Then supply the brief, sources and relevant [direction criteria](direction-and-taste.md).
 
-> What drew your eye, what changed and what stayed with you? Where did you have to guess? Compare that first impression with the intended experience. Check whether the opening sets up the turn, the pauses do work and the ending lands. Can the subject be swapped out? Are words readable and pulling their weight? Flag unsupported claims, UI or provenance gaps against the supplied evidence.
+> What drew your eye, what changed and what stayed with you? Where did you have to guess? After seeing the brief, distinguish what came across unaided from what only makes sense in hindsight. Which moment most helped or hurt the intended experience? Consider the opening, pauses, ending, specificity to the subject and what the words add. Flag unsupported claims, UI or provenance gaps against the supplied evidence.
 
 ### Craft & Decoded Quality
 
